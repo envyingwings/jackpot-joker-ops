@@ -167,7 +167,7 @@
       "note_filename": "new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions",
       "source": "https://jackpotjoker.co.uk/competitions/new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-9",
       "draw_date": "29/11/2028",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "2.00",
       "prize_value": "0.00",
       "categories": [
@@ -1169,5 +1169,5 @@
       "image_path": "/img/w=1024,f=webp/carousels/20261102-115446-542b4cad-152f-4036-9cbf-1e12b40b7ddd.png?v=3"
     }
   ],
-  "last_scraped": "2026-12-05T16:15:49.771069"
+  "last_scraped": "2026-12-06T16:16:24.384232"
 }
