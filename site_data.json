@@ -165,9 +165,9 @@
     {
       "title": "NEW Ticket Takeover - win a huge ticket bundle into the competitions!",
       "note_filename": "new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions",
-      "source": "https://jackpotjoker.co.uk/competitions/new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-13",
+      "source": "https://jackpotjoker.co.uk/competitions/new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-14",
       "draw_date": "29/11/2028",
-      "status": "Inactive",
+      "status": "Active",
       "ticket_price": "2.00",
       "prize_value": "0.00",
       "categories": [
@@ -1009,7 +1009,7 @@
       "note_filename": "win-a-shark-cryoglow-led-face-mask-with-under-eye-cooling-anti-ageing",
       "source": "https://jackpotjoker.co.uk/competitions/win-a-shark-cryoglow-led-face-mask-with-under-eye-cooling-anti-ageing",
       "draw_date": "17/12/2026",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "0.10",
       "prize_value": "0.00",
       "categories": [
@@ -1045,10 +1045,10 @@
     {
       "title": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB",
       "note_filename": "apple-ipad-11-inch-a16-chip-11-inch-model-liquid-retina-display-128gb",
-      "source": "https://jackpotjoker.co.uk/competitions/apple-ipad-11-inch-a16-chip-11-inch-model-liquid-retina-display-128gb",
-      "draw_date": "29/11/2026",
-      "status": "Inactive",
-      "ticket_price": "2.00",
+      "source": "https://jackpotjoker.co.uk/competitions/apple-ipad-11-inch-a16-chip-11-inch-model-liquid-retina-display-128gb-copy-copy",
+      "draw_date": "27/12/2026",
+      "status": "Active",
+      "ticket_price": "0.10",
       "prize_value": "398.00",
       "categories": [
         "Tech"
@@ -1058,7 +1058,7 @@
         "Tech"
       ],
       "description": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB",
-      "image_path": "/img/w=640,f=webp/competitions/20261123-083039-0c5f37f4-b703-4781-9e25-28ac66d4fbab.png?v=3"
+      "image_path": "/img/w=1024,f=webp/competitions/20261123-083039-0c5f37f4-b703-4781-9e25-28ac66d4fbab.png?v=3"
     },
     {
       "title": "Win a META QUEST 3S 128GB All-in-One VR Headset with Resident Evil 4",
@@ -1202,5 +1202,5 @@
       "image_path": "/img/w=640,f=webp/competitions/20261213-193923-4e213ea4-6af7-4511-85e2-567d48c682cc.png?v=3"
     }
   ],
-  "last_scraped": "2026-12-17T14:07:05.145504"
+  "last_scraped": "2026-12-18T13:44:14.856979"
 }
