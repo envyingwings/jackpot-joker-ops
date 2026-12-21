@@ -167,7 +167,7 @@
       "note_filename": "new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions",
       "source": "https://jackpotjoker.co.uk/competitions/new-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-15",
       "draw_date": "29/11/2028",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "2.00",
       "prize_value": "0.00",
       "categories": [
@@ -287,9 +287,9 @@
     {
       "title": "Ticket Takeover - win a huge ticket bundle into the competitions!",
       "note_filename": "ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions",
-      "source": "https://jackpotjoker.co.uk/competitions/ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-3",
-      "draw_date": "29/11/2026",
-      "status": "Inactive",
+      "source": "https://jackpotjoker.co.uk/competitions/ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-4",
+      "draw_date": "29/11/2028",
+      "status": "Active",
       "ticket_price": "2.00",
       "prize_value": "0.00",
       "categories": [
@@ -462,7 +462,7 @@
       "note_filename": "jokers-tech-toys-takeaway-15000-in-prizes-to-be-won-instantly",
       "source": "https://jackpotjoker.co.uk/competitions/jokers-tech-toys-takeaway-15000-in-prizes-to-be-won-instantly",
       "draw_date": "20/12/2026",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "1.00",
       "prize_value": "0.00",
       "categories": [
@@ -691,7 +691,7 @@
       "note_filename": "newest-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions",
       "source": "https://jackpotjoker.co.uk/competitions/newest-ticket-takeover-win-a-huge-ticket-bundle-into-the-competitions-13",
       "draw_date": "29/11/2028",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "2.00",
       "prize_value": "0.00",
       "categories": [
@@ -793,7 +793,7 @@
       "note_filename": "jokers-christmas-cash-grab-24-presents-to-find-over-12000-in-prizes-inc-2-x-1000-top-prizes",
       "source": "https://jackpotjoker.co.uk/competitions/jokers-christmas-cash-grab-24-presents-to-find-over-12-000-in-prizes-inc-2-x-1000-top-prizes",
       "draw_date": "20/12/2026",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "0.50",
       "prize_value": "0.00",
       "categories": [
@@ -1101,7 +1101,7 @@
       "note_filename": "win-a-nintendo-switch-2-extra-joycon-controllers-sonic-origins-game",
       "source": "https://jackpotjoker.co.uk/competitions/win-a-nintendo-switch-2-extra-joycon-controllers-sonic-origins-game",
       "draw_date": "20/12/2026",
-      "status": "Active",
+      "status": "Inactive",
       "ticket_price": "1.00",
       "prize_value": "0.00",
       "categories": [
@@ -1189,18 +1189,39 @@
     {
       "title": "Jokers Christmas Cash Climb - Guaranteed \u00a3500 Cash Win  (\u00a31500 MAX)",
       "note_filename": "jokers-christmas-cash-climb-guaranteed-500-cash-win-1500-max",
-      "source": "https://jackpotjoker.co.uk/competitions/jokers-christmas-cash-climb-guaranteed-500-cash-win-1500-max",
-      "draw_date": "20/12/2026",
+      "source": "https://jackpotjoker.co.uk/competitions/jokers-christmas-cash-climb-guaranteed-500-cash-win-1500-max-copy",
+      "draw_date": "28/12/2026",
       "status": "Active",
-      "ticket_price": "2.50",
+      "ticket_price": "2.00",
       "prize_value": "0.00",
-      "categories": [],
+      "categories": [
+        "Cash"
+      ],
       "tags": [
-        "competition"
+        "competition",
+        "Cash"
       ],
       "description": "\ud83c\udf85 JACKPOT JOKER'S CHRISTMAS CASH CLIMB! \ud83c\udf84\n\nHOW HIGH CAN THE JACKPOT GO?\n\nThis Christmas, we're turning up the excitement with the Christmas Cash Climb!\n\nWe're giving you the chance to win a HUGE cash prize, but here's the twist... the more tickets that are sold, the higher the jackpot climbs!\n\nWe're guaranteeing a MINIMUM \u00a3500 CASH POT, but if ticket sales reach the top, that prize will TRIPLE to an incredible \u00a31,500! \ud83d\udcb7\n\n\ud83c\udf81 THE CHRISTMAS CASH CLIMB\n\nHere's how high the jackpot can go:\n\n\ud83d\udfe2 \u00a3500 CASH POT \u2013 0% to 49% of tickets sold\n\ud83d\udd34 \u00a3750 CASH POT \u2013 50% to 74% of tickets sold\n\u26aa \u00a31,000 CASH POT \u2013 75% to 99% of tickets sold\n\ud83d\udfe1 \u00a31,500 CASH POT \u2013 100% of tickets sold!\n\n\ud83d\ude80 THE MORE TICKETS SOLD, THE BIGGER THE JACKPOT!\n\nEvery ticket sold brings us closer to the next level. Will we stop at \u00a3500, climb to \u00a3750, push towards \u00a31,000 or reach the ultimate Christmas jackpot of \u00a31,500?\n\nThere's only one way to find out!\n\nGet your entries in, keep an eye on the climb and let's make this Christmas one to remember!\n\n\ud83c\udf84 JACKPOT JOKER \u2013 MAKING CHRISTMAS A LITTLE MORE EXCITING! \ud83c\udf84",
-      "image_path": "/img/w=640,f=webp/competitions/20261213-193923-4e213ea4-6af7-4511-85e2-567d48c682cc.png?v=3"
+      "image_path": "/img/w=1024,f=webp/competitions/20261213-193923-4e213ea4-6af7-4511-85e2-567d48c682cc.png?v=3"
+    },
+    {
+      "title": "Joker World Darts Championships - 20 Darts Players To Find, Over \u00a310,000 In Prizes inc 2 x \u00a31000 Top Prizes",
+      "note_filename": "joker-world-darts-championships-20-darts-players-to-find-over-10000-in-prizes-inc-2-x-1000-top-prizes",
+      "source": "https://jackpotjoker.co.uk/competitions/joker-world-darts-championships-20-darts-players-to-find-over-10-000-in-prizes-inc-2-x-1000-top-prizes",
+      "draw_date": "31/01/2027",
+      "status": "Active",
+      "ticket_price": "0.50",
+      "prize_value": "0.00",
+      "categories": [
+        "Instant Wins"
+      ],
+      "tags": [
+        "competition",
+        "Instant-Wins"
+      ],
+      "description": "Joker World Darts Championships - 20 Darts Players To Find, Over \u00a310,000 In Prizes inc 2 x \u00a31000 Top Prizes\n\nHidden throughout this competition are 20 Dart Boards and claim a secret cash prize! Every Dart Board found is your key to the final challenge\u2026 but only the lucky players who discover one will get to play! \ud83d\udcb0\n\n\ud83d\udcb8 OVER \u00a310000 IN CASH PRIZES Up For Grabs! - Follow Our Facebooks for regular boosts and updates.\n\n\ud83c\udfd0 HOW Jokers World Darts Champs Works\n\nWe've hidden 20 Mystery Presents at random throughout the tickets.\n\nIf you discover a Dart Board:\n\n\ud83d\udcf8 Take a screenshot.\n\ud83d\udcf2 Post it in our Facebook group: https://www.facebook.com/groups/jackpotjokerraffles/\n\nOnce verified, you've earned your place in Jokers World Darts Championship \ud83d\udd25\n\nYou'll be presented with 20 Dart Boards (numbered 1\u201320), each concealing a secret cash prize.\n\n\ud83d\udc49 Choose your Number\u2026 and reveal what's hidden inside! \ud83d\udcb0\u2728\n\n\ud83c\udfd0 Hidden Present Prizes\n\n\ud83d\udcb0 x2 \u2013 \u00a31,000\n\n\ud83d\udcb0 x1 \u2013 \u00a3500\n\n\ud83d\udcb0 x1 \u2013 \u00a3400\n\n\ud83d\udcb0 x1 \u2013 \u00a3300\n\n\ud83d\udcb0 x1 \u2013 \u00a3200\n\n\ud83d\udcb0 x4\u2013 \u00a3150\n\n\ud83d\udcb0 x5 \u2013 \u00a3100\n\n\ud83d\udcb0 x5 \u2013 \u00a350\n\n\u2b50 BONUS FEATURE \u2013Find the darts player\n\nHidden in the draw are 20 Darts players including some of the All time Greats, Phil Taylor, Luke Littler, Dennis Priestly, Beau Greaves, Raymon Van Barnveld & More. Each player has a cash value against them. Find the player and post in our facebook group to claim you prize. \n\n\ud83d\udcf8 Post your screenshot in the Facebook group.\n\ud83c\udfb2 Choose how many wheel shuffles you'd like.\n\ud83d\udcfa We'll go LIVE and spin the Christmas wheel of wonder for you! \ud83c\udfa1\n\n\u2b50 SUPER BONUS FEATURE \u2013 Bullseye Super Spins! \ud83c\udfa1\n\nSUPER - Spins\n\n\ud83d\udcb7 x1 \u2013 \u00a31000 Cash\n\n\ud83d\udcb7 x1 \u2013 \u00a3500 Cash\n\n\ud83d\udcb7 x1 \u2013 \u00a3400 Cash\n\n\ud83d\udcb7 x1 \u2013 \u00a3300 Cash\n\n\ud83d\udcb7 x3\u2013 \u00a3250 Cash\n\n\ud83d\udcb7 x5 \u2013 \u00a3200 Cash\n\n\ud83d\udcb7 x4\u2013 \u00a3150 Cash\n\n\ud83d\udcb7 x4 \u2013 \u00a3100 Cash\n\n2 xSuper Spins are hidden in the draw find one and you could win \u00a31000 Instantly on our Super Wheel Of Wonder\n\n\ud83d\udcf8 Post your screenshot in the Facebook group.\n\ud83c\udfb2 Choose how many wheel shuffles you'd like.\n\ud83d\udcfa We'll go LIVE and spin the Christmas Super wheel of wonder for you! \ud83c\udfa1\n\n\u00a0\n\n\ud83d\udee1\ufe0f FAIR PLAY GUARANTEED\n\nAll Dart Boards  Spins, and Players are securely allocated, date and time stamped before the competition begins, ensuring every prize is completely random, fair and transparent.\n\n\ud83c\udfd0 Will you find a Dart Board\u2026 earn your place in Jokers World Championships \u2026 and walk away with the biggest prize?\n\nGood luck... and may the Dart Boards, Players & Bullseye Spins be with you! \ud83c\udfd0\ud83d\udca5\ud83d\udcb0",
+      "image_path": "/img/w=640,f=webp/competitions/20261221-105635-0ae5c0a2-b685-4570-954c-4b46ca80ebd3.png?v=3"
     }
   ],
-  "last_scraped": "2026-12-20T13:09:34.516026"
+  "last_scraped": "2026-12-21T16:46:17.831573"
 }
