@@ -94,9 +94,9 @@
     {
       "title": "Win a Luxury Hot Tub Break for upto 8 People at Tattershall Lakes",
       "note_filename": "win-a-luxury-hot-tub-break-for-upto-8-people-at-tattershall-lakes",
-      "source": "https://jackpotjoker.co.uk/competitions/win-a-luxury-hot-tub-escape-at-tattershall-lakes-for-upto-8-people-copy",
-      "draw_date": "15/11/2026",
-      "status": "Inactive",
+      "source": "https://jackpotjoker.co.uk/competitions/win-a-luxury-hot-tub-escape-at-tattershall-lakes-for-upto-8-people-copy-copy",
+      "draw_date": "24/01/2027",
+      "status": "Active",
       "ticket_price": "1.00",
       "prize_value": "0.00",
       "categories": [
@@ -1135,10 +1135,10 @@
     {
       "title": "Win a Perfect Draft Pro Beer Machine",
       "note_filename": "win-a-perfect-draft-pro-beer-machine",
-      "source": "https://jackpotjoker.co.uk/competitions/win-a-perfect-draft-pro-beer-machine",
-      "draw_date": "13/12/2026",
-      "status": "Inactive",
-      "ticket_price": "1.00",
+      "source": "https://jackpotjoker.co.uk/competitions/win-a-perfect-draft-pro-beer-machine-copy",
+      "draw_date": "31/12/2026",
+      "status": "Active",
+      "ticket_price": "0.10",
       "prize_value": "0.00",
       "categories": [
         "Tech"
@@ -1148,7 +1148,7 @@
         "Tech"
       ],
       "description": "Win a Perfect Draft Pro Beer Machine",
-      "image_path": "/img/w=640,f=webp/competitions/20261203-143500-7a52aaf9-d515-4abe-893e-4812934130ab.png?v=3"
+      "image_path": "/img/w=1024,f=webp/competitions/20261203-143500-7a52aaf9-d515-4abe-893e-4812934130ab.png?v=3"
     },
     {
       "title": "New JOKERS CHRISTMAS CASH BONANZA - \u00a31500 Guaranteed End Prize + 10 x \u00a3100 Instants",
@@ -1223,5 +1223,5 @@
       "image_path": "/img/w=640,f=webp/competitions/20261221-105635-0ae5c0a2-b685-4570-954c-4b46ca80ebd3.png?v=3"
     }
   ],
-  "last_scraped": "2026-12-21T16:46:17.831573"
+  "last_scraped": "2026-12-22T14:53:18.026199"
 }
